@@ -69,7 +69,7 @@ function App() {
           <Route path="/goods-receipts/create" element={isAuthenticated ? <GoodsReceiptForm /> : <Navigate to="/login" />} />
         </Routes>
       </BrowserRouter>
-      <Toaster position="top-right" />
+      <Toaster position="top-center" richColors closeButton />
     </div>
   );
 }
